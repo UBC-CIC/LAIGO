@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "description": "Lambda layer for node-pg-migrate and pg",
   "dependencies": {
-    "node-pg-migrate": "9.0.0",
+    "node-pg-migrate": "9.0.1",
     "pg": "8.23.1"
   },
   "overrides": {
